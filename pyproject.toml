@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "marquee-serve"
+version = "0.1.0"
+description = "Put a public URL in front of a local server, behind a pluggable tunnel seam (cloudflare/localhost.run/ngrok)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Daniel Tan" }]
+keywords = ["tunnel", "cloudflared", "ngrok", "localhost.run", "http", "serve", "dashboard"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+marquee = "marquee.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/marquee"]
