@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Retired — merged into [lobby](https://github.com/dtch1997/lobby)** (v0.3.0, 2026-07-10).
+> The provider seam lives on as `lobby.tunnel` (same API: `tunnel(port)`,
+> `Tunnel`, `register_provider`, `parse_tunnel_url`); the standalone
+> `serve(directory)` is replaced by `lobby.serve_dir`, which also registers the
+> app on the shared hub index. This repo is archived and will receive no updates.
+
 # marquee
 
 Put a public URL in front of a local server — behind a pluggable **tunnel seam**.
